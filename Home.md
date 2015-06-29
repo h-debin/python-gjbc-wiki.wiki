@@ -38,3 +38,11 @@ groupby uniq迭代器
 实现两个方法 __enter__  __exit__
 contextlib模块给with语句提供了一些辅助类,最有用的是contextmanager
 ```
+####3.2访问超类中的方法
+```
+类的__mro__特性用来存储线性化计算的结果
+```
+####3.4.1描述符
+```
+描述符类基于3个特殊方法 __set__ __get__ __delete__
+```
