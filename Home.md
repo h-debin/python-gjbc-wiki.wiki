@@ -24,5 +24,13 @@ multitask 模块
 ```
 islice 窗口迭代器
 tee 往返迭代器
-groupby uniq 迭代器
+groupby uniq迭代器
+```
+###2.3装饰器
+####1.常见的装饰器模式
+```
+参数检查
+缓存
+代理
+上下文提供者
 ```
