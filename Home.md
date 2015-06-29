@@ -36,4 +36,5 @@ groupby uniq迭代器
 ####2.4 with
 ```
 实现两个方法 __enter__  __exit__
+contextlib模块给with语句提供了一些辅助类,最有用的是contextmanager
 ```
