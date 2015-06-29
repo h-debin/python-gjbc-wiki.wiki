@@ -16,3 +16,13 @@ sudo easy_install py
 next
 __iter__
 ```
+####4.协同程序
+```
+multitask 模块
+```
+####5.itertools模块
+```
+islice 窗口迭代器
+tee 往返迭代器
+groupby uniq 迭代器
+```
