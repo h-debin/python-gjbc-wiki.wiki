@@ -10,3 +10,9 @@ sudo python ez_setup.py setuptools
 使用easy_install
 sudo easy_install py
 ```
+####3.迭代器
+```
+基于两个方法
+next
+__iter__
+```
