@@ -59,3 +59,13 @@ property提供了一个内建的描述符类型,它知道如何将一个特性�
 ```
 __new__ 必须返回一个类的实例.可以在对象创建之前或之后修改类.在比__init__更低的层次上.
 ```
+####4.2.1变量
+```
+常量:使用大写和一个下划线
+私有变量:加前导下划线
+```
+####4.8有用的工具
+```
+Pylint:元代码分析器 easy_install logilab.pylintinstaller
+CloneDigger:重复代码侦测工具 easy_install CloneDigger
+```
